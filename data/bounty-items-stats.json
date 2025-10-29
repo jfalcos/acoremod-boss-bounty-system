@@ -1,0 +1,474 @@
+{
+  "_comment": "Boss Bounty System - Item Stats Configuration",
+  "_instructions": "Edit these values to balance bounty items. Based on existing legendaries but 'ridiculous' for server balance.",
+  "_format": "All items use existing displayIDs, just customize stats here",
+
+  "weapons": [
+    {
+      "entry": 60001,
+      "name": "Bounty: Flamebound Executioner",
+      "base_item": "Sulfuras, Hand of Ragnaros (17182)",
+      "displayid": 29698,
+      "class": 2,
+      "subclass": 5,
+      "InventoryType": 17,
+      "Quality": 4,
+      "item_level": 226,
+      "required_level": 70,
+
+      "stats": {
+        "strength": 150,
+        "stamina": 200,
+        "critical_strike_rating": 80,
+        "haste_rating": 60
+      },
+
+      "damage": {
+        "min": 450,
+        "max": 675,
+        "speed": 3.4,
+        "dps": 495.6
+      },
+
+      "proc": {
+        "description": "Chance on hit to deal 3000-5000 fire damage",
+        "spell_id": 60101,
+        "proc_chance": 15
+      },
+
+      "vendor_cost_tokens": 150,
+      "notes": "2H Mace, fire theme, ridiculous DPS for farming"
+    },
+
+    {
+      "entry": 60002,
+      "name": "Bounty: Frostbite Cleaver",
+      "base_item": "Shadowmourne (49623)",
+      "displayid": 65153,
+      "class": 2,
+      "subclass": 1,
+      "InventoryType": 17,
+      "Quality": 4,
+      "item_level": 226,
+      "required_level": 70,
+
+      "stats": {
+        "strength": 160,
+        "stamina": 220,
+        "critical_strike_rating": 90,
+        "armor_penetration_rating": 70
+      },
+
+      "damage": {
+        "min": 480,
+        "max": 720,
+        "speed": 3.5,
+        "dps": 514.3
+      },
+
+      "proc": {
+        "description": "Attacks slow target by 30% for 5 seconds",
+        "spell_id": 60102,
+        "proc_chance": 20
+      },
+
+      "vendor_cost_tokens": 150,
+      "notes": "2H Axe, frost theme, slow proc OP for kiting"
+    },
+
+    {
+      "entry": 60003,
+      "name": "Bounty: Shadow's Whisper",
+      "base_item": "Shadowblade (2163)",
+      "displayid": 20291,
+      "class": 2,
+      "subclass": 15,
+      "InventoryType": 13,
+      "Quality": 4,
+      "item_level": 213,
+      "required_level": 70,
+
+      "stats": {
+        "agility": 120,
+        "stamina": 150,
+        "critical_strike_rating": 70,
+        "attack_power": 240
+      },
+
+      "damage": {
+        "min": 180,
+        "max": 335,
+        "speed": 1.8,
+        "dps": 286.1
+      },
+
+      "proc": {
+        "description": "Increases stealth detection and movement speed in stealth by 20%",
+        "spell_id": 60103,
+        "proc_chance": 0,
+        "is_passive": true
+      },
+
+      "vendor_cost_tokens": 120,
+      "notes": "Dagger, rogue/stealth utility, passive bonus"
+    },
+
+    {
+      "entry": 60004,
+      "name": "Bounty: Lightbringer's Wrath",
+      "base_item": "Thunderfury (19019)",
+      "displayid": 30606,
+      "class": 2,
+      "subclass": 7,
+      "InventoryType": 13,
+      "Quality": 4,
+      "item_level": 213,
+      "required_level": 70,
+
+      "stats": {
+        "intellect": 100,
+        "spirit": 80,
+        "spell_power": 450,
+        "mp5": 40
+      },
+
+      "damage": {
+        "min": 120,
+        "max": 224,
+        "speed": 1.9,
+        "dps": 181.1
+      },
+
+      "proc": {
+        "description": "Your healing spells have a chance to grant a HoT (500 HP/tick over 10 sec)",
+        "spell_id": 60104,
+        "proc_chance": 25
+      },
+
+      "vendor_cost_tokens": 120,
+      "notes": "1H Sword, healer weapon, strong HoT proc"
+    }
+  ],
+
+  "armor": [
+    {
+      "entry": 60005,
+      "name": "Bounty: Dragonheart Chestguard",
+      "base_item": "Breastplate of the Chromatic Flight (12895)",
+      "displayid": 28335,
+      "class": 4,
+      "subclass": 4,
+      "InventoryType": 5,
+      "Quality": 4,
+      "item_level": 213,
+      "required_level": 70,
+
+      "stats": {
+        "strength": 100,
+        "stamina": 180,
+        "defense_rating": 60,
+        "dodge_rating": 50,
+        "fire_resistance": 75
+      },
+
+      "armor": 1800,
+      "sockets": 3,
+      "socket_bonus": "+12 stamina",
+
+      "proc": {
+        "description": "When hit, chance to breathe fire dealing 2000 damage to nearby enemies",
+        "spell_id": 60105,
+        "proc_chance": 10
+      },
+
+      "vendor_cost_tokens": 100,
+      "notes": "Plate chest, tank focused, AoE proc"
+    },
+
+    {
+      "entry": 60006,
+      "name": "Bounty: Voidwalker's Mantle",
+      "base_item": "Various cloth shoulders",
+      "displayid": 16676,
+      "class": 4,
+      "subclass": 1,
+      "InventoryType": 3,
+      "Quality": 4,
+      "item_level": 213,
+      "required_level": 70,
+
+      "stats": {
+        "intellect": 80,
+        "stamina": 100,
+        "spell_power": 180,
+        "critical_strike_rating": 60
+      },
+
+      "armor": 280,
+      "sockets": 2,
+      "socket_bonus": "+9 spell power",
+
+      "proc": {
+        "description": "Shadow spells cost 5% less mana",
+        "spell_id": 60106,
+        "proc_chance": 0,
+        "is_passive": true
+      },
+
+      "vendor_cost_tokens": 80,
+      "notes": "Cloth shoulders, shadow caster, mana reduction"
+    },
+
+    {
+      "entry": 60007,
+      "name": "Bounty: Flamewarden's Crown",
+      "base_item": "Circle of Flame (11808)",
+      "displayid": 28268,
+      "class": 4,
+      "subclass": 3,
+      "InventoryType": 1,
+      "Quality": 4,
+      "item_level": 213,
+      "required_level": 70,
+
+      "stats": {
+        "agility": 90,
+        "stamina": 140,
+        "critical_strike_rating": 70,
+        "attack_power": 180
+      },
+
+      "armor": 900,
+      "sockets": 2,
+      "socket_bonus": "+8 agility",
+
+      "proc": {
+        "description": "Increases all fire damage dealt by 5%",
+        "spell_id": 60107,
+        "proc_chance": 0,
+        "is_passive": true
+      },
+
+      "vendor_cost_tokens": 80,
+      "notes": "Mail helm, hunter/shaman DPS, fire damage boost"
+    }
+  ],
+
+  "trinkets": [
+    {
+      "entry": 60008,
+      "name": "Bounty Token of the Enraged",
+      "base_item": "Darkmoon Card (31768)",
+      "displayid": 31768,
+      "class": 4,
+      "subclass": 0,
+      "InventoryType": 12,
+      "Quality": 4,
+      "item_level": 200,
+      "required_level": 70,
+
+      "stats": {
+        "attack_power": 150,
+        "passive": true
+      },
+
+      "on_use": {
+        "description": "Gain 25% haste for 20 seconds",
+        "spell_id": 60108,
+        "cooldown_seconds": 120
+      },
+
+      "vendor_cost_tokens": 60,
+      "notes": "DPS trinket, huge haste on-use"
+    },
+
+    {
+      "entry": 60009,
+      "name": "Bounty Mark of the Fortified",
+      "base_item": "Lifestone (833)",
+      "displayid": 22978,
+      "class": 4,
+      "subclass": 0,
+      "InventoryType": 12,
+      "Quality": 4,
+      "item_level": 200,
+      "required_level": 70,
+
+      "stats": {
+        "stamina": 120,
+        "passive": true
+      },
+
+      "on_use": {
+        "description": "Absorbs 5000 damage for 15 seconds",
+        "spell_id": 60109,
+        "cooldown_seconds": 120
+      },
+
+      "vendor_cost_tokens": 60,
+      "notes": "Tank trinket, damage absorption shield"
+    },
+
+    {
+      "entry": 60010,
+      "name": "Bounty Shard of Chaos",
+      "base_item": "Darkmoon Card: Maelstrom (19289)",
+      "displayid": 31770,
+      "class": 4,
+      "subclass": 0,
+      "InventoryType": 12,
+      "Quality": 4,
+      "item_level": 200,
+      "required_level": 70,
+
+      "stats": {
+        "spell_power": 150,
+        "passive": true
+      },
+
+      "on_use": {
+        "description": "Randomly casts a beneficial or harmful spell on you (high risk, high reward)",
+        "spell_id": 60110,
+        "cooldown_seconds": 300
+      },
+
+      "vendor_cost_tokens": 40,
+      "notes": "Caster trinket, RNG chaos effect - could buff massively or debuff"
+    }
+  ],
+
+  "consumables": [
+    {
+      "entry": 60011,
+      "name": "Bounty Hunter's Flask",
+      "displayid": 22854,
+      "class": 0,
+      "subclass": 3,
+      "Quality": 4,
+      "stackable": 20,
+      "
+
+      "effect": {
+        "description": "+100 to all stats for 2 hours, persists through death",
+        "spell_id": 60111,
+        "duration_seconds": 7200
+      },
+
+      "vendor_cost_tokens": 10,
+      "notes": "Super flask, better than any normal flask"
+    },
+
+    {
+      "entry": 60012,
+      "name": "Emergency Bounty Scroll",
+      "displayid": 11951,
+      "class": 0,
+      "subclass": 0,
+      "Quality": 3,
+      "stackable": 20,
+
+      "effect": {
+        "description": "Teleports your group to the entrance of the last bounty boss you killed",
+        "spell_id": 60112,
+        "charges": 3
+      },
+
+      "vendor_cost_tokens": 15,
+      "notes": "Group teleport, 3 charges, saves travel time"
+    },
+
+    {
+      "entry": 60013,
+      "name": "Bounty Power Elixir",
+      "displayid": 17403,
+      "class": 0,
+      "subclass": 1,
+      "Quality": 4,
+      "stackable": 20,
+
+      "effect": {
+        "description": "+50% damage and healing done for 30 seconds, all cooldowns ignore restrictions during buff",
+        "spell_id": 60113,
+        "duration_seconds": 30
+      },
+
+      "vendor_cost_tokens": 20,
+      "notes": "Clutch elixir for hard fights, extremely powerful"
+    }
+  ],
+
+  "cosmetics": [
+    {
+      "entry": 60014,
+      "name": "Bounty Hunter's Tabard",
+      "displayid": 23709,
+      "class": 4,
+      "subclass": 0,
+      "InventoryType": 19,
+      "Quality": 3,
+
+      "requirement": "Kill 100 bounty bosses",
+      "vendor_cost_tokens": 50,
+      "notes": "Cosmetic tabard with skull icon"
+    },
+
+    {
+      "entry": 60015,
+      "name": "Glowing Weapon Enchant (Red)",
+      "displayid": 0,
+      "class": 7,
+      "subclass": 11,
+      "Quality": 3,
+
+      "effect": {
+        "description": "Permanent red glow on weapon",
+        "spell_id": 60114
+      },
+
+      "vendor_cost_tokens": 40,
+      "notes": "Visual enchant, no stats"
+    },
+
+    {
+      "entry": 60016,
+      "name": "Glowing Weapon Enchant (Blue)",
+      "displayid": 0,
+      "class": 7,
+      "subclass": 11,
+      "Quality": 3,
+
+      "effect": {
+        "description": "Permanent blue glow on weapon",
+        "spell_id": 60115
+      },
+
+      "vendor_cost_tokens": 40,
+      "notes": "Visual enchant, no stats"
+    }
+  ],
+
+  "currency": [
+    {
+      "entry": 60000,
+      "name": "Bounty Token",
+      "displayid": 31768,
+      "class": 12,
+      "subclass": 0,
+      "Quality": 1,
+      "stackable": 5000,
+      "Flags": 1,
+      "Bonding": 1,
+
+      "notes": "Currency item, soulbound, visible in bags"
+    }
+  ],
+
+  "_balance_notes": {
+    "philosophy": "Items should feel OVERPOWERED compared to normal loot. Players earned them through hard bounty challenges.",
+    "item_level_range": "200-226 (ICC normal to heroic range)",
+    "dps_multiplier": "~1.2-1.5x normal ilvl DPS",
+    "stat_budget": "~20-30% higher than equivalent ilvl items",
+    "procs": "Should be powerful and noticeable",
+    "token_costs": "Balanced so casual = 1 item per 2-3 weeks, hardcore = 1 item per week"
+  }
+}

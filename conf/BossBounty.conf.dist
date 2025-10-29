@@ -1,0 +1,118 @@
+###############################################################################
+# Boss Bounty System Configuration
+###############################################################################
+#
+# This module adds a daily and weekly boss bounty system to your server.
+# Bosses are randomly selected with challenging modifiers that provide
+# enhanced loot and token rewards when defeated.
+#
+###############################################################################
+
+###############################################################################
+# SYSTEM SETTINGS
+###############################################################################
+
+#
+#    BountySystem.Enable
+#        Description: Enable or disable the Boss Bounty System
+#        Default:     1 (enabled)
+#                     0 (disabled)
+
+BountySystem.Enable = 1
+
+###############################################################################
+# ROTATION SETTINGS
+###############################################################################
+
+#
+#    BountySystem.DailyResetHour
+#        Description: Hour of day (0-23) when daily bounties reset
+#        Default:     3 (3:00 AM server time)
+#        Note:        Uses server local time
+#
+
+BountySystem.DailyResetHour = 3
+
+#
+#    BountySystem.WeeklyResetDay
+#        Description: Day of week when weekly bounty resets
+#        Values:      0 = Sunday
+#                     1 = Monday
+#                     2 = Tuesday (default, matches WoW retail)
+#                     3 = Wednesday
+#                     4 = Thursday
+#                     5 = Friday
+#                     6 = Saturday
+#        Default:     2 (Tuesday)
+#
+
+BountySystem.WeeklyResetDay = 2
+
+#
+#    BountySystem.DailyBountyCount
+#        Description: Total number of daily bounty bosses
+#        Default:     7
+#        Note:        Must equal DailyDungeonBossCount + DailyRaidBossCount
+#
+
+BountySystem.DailyBountyCount = 7
+
+#
+#    BountySystem.DailyDungeonBossCount
+#        Description: Number of dungeon bosses in daily rotation (uses all available if fewer)
+#        Default:     5
+#        Note:        System will use all available dungeon bosses if fewer than requested
+#
+
+BountySystem.DailyDungeonBossCount = 5
+
+#
+#    BountySystem.DailyRaidBossCount
+#        Description: Number of raid bosses in daily rotation (uses all available if fewer)
+#        Default:     2
+#        Note:        System will use all available raid bosses if fewer than requested
+#
+
+BountySystem.DailyRaidBossCount = 2
+
+###############################################################################
+# REWARD SETTINGS
+###############################################################################
+
+#
+#    BountyRewards.TokensPerModifier
+#        Description: Token rewards for each modifier count (1-6+)
+#        Format:      Comma-separated values
+#        Default:     "5,15,40,80,120,150"
+#        Note:        Array index = modifier count - 1
+#                     Example: 1 modifier = 5 tokens
+#                              2 modifiers = 15 tokens
+#                              3 modifiers = 40 tokens
+#                              6+ modifiers = 150 tokens (uses last value)
+#
+
+BountyRewards.TokensPerModifier = "5,15,40,80,120,150"
+
+#
+#    BountyRewards.ExtraLootMultiplier
+#        Description: Extra loot rolls per modifier
+#        Default:     2
+#        Note:        Formula: total_extra_rolls = modifier_count * multiplier
+#                     Example: 3 modifiers * 2 = 6 extra loot rolls
+#
+
+BountyRewards.ExtraLootMultiplier = 2
+
+###############################################################################
+# ADVANCED SETTINGS
+###############################################################################
+
+#
+# Future configuration options will be added here as the system expands:
+# - BountySystem.AllowWorldBosses (default 1)
+# - BountySystem.MinPlayerLevel (default 80)
+# - BountyRewards.WeeklyTokenMultiplier (default 5)
+# - BountySystem.AnnounceRotation (default 1)
+# - BountySystem.RequireGroupForWeekly (default 0)
+#
+###############################################################################
